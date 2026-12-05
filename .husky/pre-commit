@@ -1,0 +1,2 @@
+# Runs before every commit; a failure blocks the commit
+npm run format:check && npm run lint && npm run test:ci

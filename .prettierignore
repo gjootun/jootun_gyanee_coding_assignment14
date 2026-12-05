@@ -1,0 +1,5 @@
+build
+storybook-static
+coverage
+package-lock.json
+public/sketches
