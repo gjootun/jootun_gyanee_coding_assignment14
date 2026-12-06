@@ -8,7 +8,7 @@ export const profile = {
   github: 'https://github.com/gjootun',
   linkedin: 'https://linkedin.com/in/gyanee-jootun',
   about:
-    "I'm Gyanee, a Full Stack Web Developer based in Winnipeg. I'm finishing my coursework at RRC Polytech in December 2026 and seeking a co-op placement starting January 2027. I build PHP and MySQL applications, React front ends and REST API integrations, and I enjoy creative coding with p5.js.",
+    "I'm Gyanee, a Full Stack Web Developer based in Winnipeg. I'm finishing my coursework at RRC Polytech in December 2026 and seeking a co-op placement starting January 2027. I build web applications with PHP and MySQL, React and TypeScript, and Ruby on Rails, and I work with Python for Flask apps and data dashboards. I use Docker, Storybook, automated tests and GitHub Actions to keep my code reliable, and I enjoy creative coding with p5.js.",
   languages: 'English and French (DELF B2)',
 };
 
@@ -26,7 +26,7 @@ export const projects: Project[] = [
     title: 'TrekReady',
     description:
       'A travel destination content management system with session-based authentication and login-protected admin pages.',
-    image: '/images/trekready.svg',
+    image: '/images/treakready.png',
     link: 'https://github.com/gjootun/trekready',
     tech: ['PHP', 'MySQL', 'PDO'],
   },
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     title: 'PHP Blog Platform',
     description:
       'A blog with full create, read, update and delete features, using prepared statements and protected admin actions.',
-    image: '/images/blog.svg',
+    image: '/images/php.png',
     link: 'https://github.com/gjootun/php-blog-platform',
     tech: ['PHP', 'MySQL', 'PDO'],
   },
@@ -42,14 +42,14 @@ export const projects: Project[] = [
     title: 'Winnipeg Rec Finder',
     description:
       'A search tool for City of Winnipeg recreation complexes, with filtering, sorting and result limits.',
-    image: '/images/rec-js.svg',
+    image: '/images/recfinder.png',
     link: 'https://github.com/gjootun/winnipeg-rec-finder',
     tech: ['JavaScript', 'AJAX', 'REST API'],
   },
   {
     title: 'Winnipeg Rec Finder (React)',
     description: 'The Rec Finder rebuilt as a React application with TypeScript.',
-    image: '/images/rec-react.svg',
+    image: '/images/recfinder.png',
     link: 'https://github.com/gjootun/winnipeg-rec-finder-react',
     tech: ['React', 'TypeScript', 'REST API'],
   },
@@ -65,7 +65,7 @@ export const projects: Project[] = [
     title: 'UI Garden Component Library',
     description:
       'The reusable, tested components this portfolio is built with, documented in Storybook.',
-    image: '/images/garden.svg',
+    image: '/images/uigarden.png',
     link: 'https://github.com/gjootun',
     tech: ['React', 'TypeScript', 'Styled Components', 'Storybook', 'Docker'],
   },
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     title: 'Bison Bites Jerky & Pantry',
     description:
       'An e-commerce course project built with Rails for a fictional Manitoba snack and pantry shop.',
-    image: '/images/bison-bites.svg',
+    image: '/images/bisonbite.png',
     link: 'https://github.com/gjootun/simple_store',
     tech: ['Ruby', 'Ruby on Rails'],
   },
@@ -84,6 +84,14 @@ export const projects: Project[] = [
     image: '/images/pokedex.png',
     link: 'https://github.com/gjootun/pokedex_app',
     tech: ['Ruby', 'Ruby on Rails', 'REST API'],
+  },
+  {
+    title: 'Python Web Apps',
+    description:
+      'A Flask app that creates QR codes and converts images, and a Dash dashboard charting the City of Winnipeg population forecast.',
+    image: '/images/webapp.png',
+    link: 'https://github.com/gjootun',
+    tech: ['Python', 'Flask', 'Dash', 'pandas'],
   },
 ];
 
@@ -119,13 +127,13 @@ export const skills = [
   {
     area: 'Back end',
     description: 'Server-side applications and REST APIs.',
-    languages: 'PHP, Node.js, Express, Ruby on Rails',
+    languages: 'PHP, Node.js, Express, Ruby on Rails, Python, Flask',
     tools: 'XAMPP, PDO',
   },
   {
     area: 'Databases',
     description: 'Relational schema design and querying.',
-    languages: 'SQL, MySQL, PostgreSQL',
+    languages: 'SQL, MySQL, PostgreSQL, SQLite',
     tools: 'PDO',
   },
   {
@@ -133,6 +141,12 @@ export const skills = [
     description: 'Version control, automated checks, planning and design.',
     languages: 'Agile/Kanban, UML',
     tools: 'Git, GitHub Actions, Docker, ESLint, Prettier, Husky, VS Code, draw.io, WSL',
+  },
+  {
+    area: 'Python and data',
+    description: 'Scripts, web apps and data dashboards.',
+    languages: 'Python',
+    tools: 'Flask, Dash, pandas, Plotly, Pillow, Jupyter',
   },
 ];
 

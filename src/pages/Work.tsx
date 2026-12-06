@@ -26,12 +26,22 @@ function ProjectGrid({ items }: { items: Project[] }) {
             ))}
           </Tags>
           {project.demo && (
-            <a href={project.demo} target="_blank" rel="noopener noreferrer">
-              Run {project.title}
+            <a
+              href={project.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Run ${project.title}`}
+            >
+              Run it
             </a>
           )}
-          <a href={project.link} target="_blank" rel="noopener noreferrer">
-            View {project.title} on GitHub
+          <a
+            href={project.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`View ${project.title} on GitHub`}
+          >
+            View on GitHub
           </a>
         </Item>
       ))}

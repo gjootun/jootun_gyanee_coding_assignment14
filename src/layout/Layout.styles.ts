@@ -44,6 +44,18 @@ export const Item = styled.article`
   flex-direction: column;
   align-items: flex-start;
   gap: 0.75rem;
+
+  /* the card grows so every card in a row is the same height */
+  > div:first-of-type {
+    flex: 1;
+    max-width: none;
+  }
+
+  /* every card picture has the same shape, even if the screenshots differ */
+  img {
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+  }
 `;
 
 // Small pill-shaped tags for the tech list
@@ -54,6 +66,9 @@ export const Tags = styled.ul`
   list-style: none;
   margin: 0;
   padding: 0;
+  /* room for two lines of tags, so the links below line up */
+  min-height: 3.4rem;
+  align-content: flex-start;
 
   li {
     background: #e6f2f2;

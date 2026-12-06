@@ -1,4 +1,4 @@
-# Gyanee Jootun: Course Work Portfolio (Assignment 14)
+# Gyanee Jootun: Portfolio (Assignment 14)
 
 A Create React App portfolio built with my UI Garden component library (React, TypeScript,
 Styled Components and Storybook). It runs in Docker at <http://localhost:5575>.
